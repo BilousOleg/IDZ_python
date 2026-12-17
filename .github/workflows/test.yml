@@ -12,7 +12,7 @@ jobs:
           python-version: '3.12'
       - name: Install dependencies
         run: |
-          pip install pytest pytest-cov
+          pip install pytest pytest-asyncio pytest-cov
       - name: Run tests with coverage
         run: |
-          PYTHONPATH=. pytest --cov=security_utils tests/test_security.py
+          PYTHONPATH=. pytest --cov=security_utils --cov=recursive_search tests/
