@@ -1,8 +1,8 @@
 import asyncio
 import random
 
-async def producer(q, consumers_count):
-  for i in range(20):
+async def producer(q, consumers_count, messages_count):
+  for i in range(messages_count):
     await q.put(f"Log message №{i + 1}")
     await asyncio.sleep(random.uniform(0.1, 0.3))
   
