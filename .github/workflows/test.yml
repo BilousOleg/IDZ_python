@@ -15,4 +15,4 @@ jobs:
           pip install pytest pytest-cov
       - name: Run tests with coverage
         run: |
-          pytest --cov=security_utils test_security.py
+          pytest --cov=security_utils test/test_security.py

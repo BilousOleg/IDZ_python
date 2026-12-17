@@ -15,3 +15,4 @@ def test_password_with_admin():
 
 def test_password_with_admin_inside():
   assert validate_password("root_admin_pass") == False
+  
