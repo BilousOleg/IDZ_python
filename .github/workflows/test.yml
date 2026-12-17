@@ -13,6 +13,12 @@ jobs:
       - name: Install dependencies
         run: |
           pip install pytest pytest-cov
+      - name: Debug project structure
+        run: |
+          pwd
+          ls -la
+          ls -la tests
+          find . -name "security_utils.py" -o -name "test_security.py"
       - name: Run tests with coverage
         run: |
-          pytest --cov=security_utils tests/test_security.py
+          PYTHONPATH=. pytest --cov=security_utils tests/test_security.py
